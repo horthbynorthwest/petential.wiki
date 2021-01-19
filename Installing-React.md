@@ -6,6 +6,12 @@ In the main directory of your Django project create a new app called frontend
 django-admin startapp frontend
 ```
 
+Remember to add this new app into your installed apps in the /pet-tential/settings.py
+
+```
+frontend.apps.FrontendConfig
+```
+
 Next, within this directory create the following folders:
 
 * src
